@@ -20,4 +20,7 @@ In the following section, maintenance activities importance will be confirmed wi
 # Potential risks during engine performance
 
 Turbofan engines are composed systems which typical performance conditions are extremely severe (high temperatures and pressures, rotational speed of engine shaft causing strong vibrations, materials corrosion, potential external impacts...). Each flight represents many risks which may impact the correct performance of the engine and, hence, the safety of the flight potentially incurring in human lives.
+<p align="center">
+<img src="https://github.com/LorenzoCastroDS/TFM/blob/main/TFM_images/hazards.PNG" width="200" height="200">
+<p>
 # State of the art of predictive maintenance
