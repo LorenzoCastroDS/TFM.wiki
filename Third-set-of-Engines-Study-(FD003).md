@@ -1,0 +1,1 @@
+1 flight conditions and 2 fault classes
