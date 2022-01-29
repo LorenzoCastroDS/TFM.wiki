@@ -7,4 +7,3 @@ Direct and indirect costs associated with aircraft maintenance are:
 <p align="center">
 <img src="https://github.com/LorenzoCastroDS/TFM/blob/main/TFM_images/costs.PNG" width="500" height="400">
 <p>
-<img src="https://github.com/LorenzoCastroDS/TFM/blob/main/TFM_images/tbf_maintenance.jpg" width="500" height="324">
