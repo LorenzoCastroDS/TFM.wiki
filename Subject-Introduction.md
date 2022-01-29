@@ -1,3 +1,5 @@
+# Aerospace Maintenance
+
 Aerospace maintenance represents one of the most important procedures performed by aircraft operators. It is not only directly related to safety in-flight, but also affects the airline economy. As stated in picture below, maintenance activities may represent up to 10% of overall airline costs.
 Direct and indirect costs associated with aircraft maintenance are:
 * Materials and spares from damaged components
@@ -14,3 +16,6 @@ Engine represents almost half of overall purchase cost of the vehicle. Composed 
 <img src="https://github.com/LorenzoCastroDS/TFM/blob/main/TFM_images/distribution.PNG" width="200" height="200">
 <p>
 
+# Potential risks during engine performance
+
+# State of the art of predictive maintenance
