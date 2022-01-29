@@ -1,12 +1,13 @@
 Welcome to Lorenzo's TFM wiki!
 
+This dissertation aims to set the scope of this project thesis, illustrating the information extent, assumptions taken and results obtained, together with results believed description and available bibliography.
+
 Chapters covered in this report are the following:
 
-- Title page
 - Subject Introduction
 - Project and database Description
 - First dataset regression study
 - Second dataset regression study
 - Third dataset regression study
 - Third dataset classification study
-- Conclussions and Next steps
+- Conclusions and Next steps
